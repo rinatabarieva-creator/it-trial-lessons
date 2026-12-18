@@ -80,13 +80,22 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   font-size: clamp(1rem, 4.35vw, 1.1875rem);
   line-height: 1.24;
 }
-.hero-age {
-  justify-self: start;
-  padding: 5px 14px;
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hero-badge {
+  padding: 5px 11px;
   border: 1px solid currentColor;
   border-radius: 20px;
-  font-size: 1rem;
+  font-size: .9375rem;
   font-weight: 600;
+}
+.hero-badge-date {
+  border-color: var(--white);
+  background: var(--white);
+  color: var(--hero-purple);
 }
 .hero-visual {
   justify-self: center;
@@ -397,7 +406,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   }
   .hero-content { padding: 0; gap: 13px; }
   .hero-heading h1 { font-size: clamp(2rem, 3.8vw, 3rem); letter-spacing: -.014em; }
-  .hero-age { padding: 7px 15px; font-size: 1.0625rem; }
+  .hero-badge { padding: 7px 15px; font-size: 1.0625rem; }
   .hero-form { width: min(100%, var(--hero-form-width)); gap: 18px; }
   .hero-form .form-field > label { line-height: 1.5; }
   .hero-form .form-field > input { min-height: clamp(48px, 4.5vw, 54px); }
