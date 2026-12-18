@@ -356,7 +356,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   line-height: 1.35;
 }
 .parent-icon { width: 24px; height: 24px; }
-.questions { gap: 20px; }
+.questions {
+  gap: 20px;
+  background: linear-gradient(150deg, var(--hero-purple) 58%, var(--hero-orange) 90%, var(--hero-yellow));
+}
 .questions-art { display: none; }
 .footer {
   margin-top: clamp(34px, 6vw, 66px);
@@ -481,8 +484,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     gap: clamp(20px, 2.6vw, 32px);
     min-height: clamp(300px, 32vw, 386px);
     overflow: hidden;
-    background: radial-gradient(ellipse 58% 150% at 100% 25%,
-      #98ef78 0%, #75e890 32%, #3bd5b6 49%, #318b77 66%, #2d493f 82%, var(--ink) 97%);
+    background: linear-gradient(115deg, var(--hero-purple) 43%, var(--hero-orange) 78%, var(--hero-yellow));
   }
   .questions > :not(.questions-art) { grid-column: 1; }
   .questions-art {
